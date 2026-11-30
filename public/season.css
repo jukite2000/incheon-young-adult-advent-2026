@@ -1,0 +1,158 @@
+:root {
+  --season-color: #4b2b68;
+  --season-ink: #ffffff;
+  --season-muted: #e8dbee;
+  --season-highlight: #edceff;
+  --season-border: #b697ce;
+}
+
+body { background: #f5f0f8; color: #352344; }
+.page-shell { background: #fcfaff; }
+.site-header,
+.hero,
+.detail-top {
+  background: var(--season-color);
+  color: var(--season-ink);
+  transition: background-color .6s ease, color .6s ease;
+}
+.site-header { border-bottom: 1px solid var(--season-border); justify-content: space-between; gap: 10px; padding: 0 20px; }
+.header-copy { min-width: 0; }
+.header-logo { flex: none; display: flex; align-items: center; background: #4b2b68; border-radius: 8px; padding: 5px 7px; }
+.header-logo img { display: block; width: 150px; height: auto; }
+.detail-top { border-bottom: 1px solid var(--season-border); }
+.header-mark { border-color: var(--season-border); color: var(--season-highlight); }
+.eyebrow,
+.season,
+.detail-meta { color: var(--season-highlight); }
+.hero h1 em { color: var(--season-highlight); }
+.hero-desc,
+.back-link { color: var(--season-muted); }
+.hero:after { color: var(--season-highlight); opacity: .15; }
+
+.progress-card,
+.content-card,
+.day-row { border-color: #e9e0ed; }
+.section-kicker,
+.content-card h2 { color: #75508c; }
+.progress-heading span,
+.today-date,
+.status.today { color: #694582; }
+.progress-track { background: #eee7f2; }
+.progress-fill { background: #7b52a0; }
+.primary-btn,
+.pill { background: #69418b; color: #ffffff; }
+.primary-btn:hover { background: #563273; }
+.today-card,
+.offseason { background: #f1eaf7; border-color: #dfd0e9; }
+.today-card:after { color: #b99ccc80; }
+.day-row.today { border-color: #aa86c1; background: #fbf7fe; }
+.day-number,
+.day-row.today .day-number {
+  background: var(--day-color, #4b2b68);
+  color: var(--day-ink, #ffffff);
+  border: 1px solid #84669a33;
+}
+.week-heading { color: #785a8d; }
+.check-btn,
+.secondary-btn { background: #f6effa; border-color: #d9c6e5; color: #62417c; }
+.answer-input,
+.reflection-input { border-color: #dacbe3; background: #fffcff; color: #352344; }
+.actions .secondary-btn { color: #62417c; }
+.complete-banner,
+.notice { background: #efe9f5; color: #563872; }
+.feedback.ok,
+.status.complete { color: #476f53; }
+.prayer-card { background: #f8f3fb; border-color: #dfd0e9; }
+.prayer-text { margin: 0; font-size: 14px; line-height: 1.9; white-space: pre-line; word-break: keep-all; }
+.weekly-row { margin: 1px 0 10px 13px; background: #f8f2fc; border-color: #d9c6e5; }
+.weekly-number { background: #765195 !important; color: #fff !important; font-size: 18px; }
+.weekly-row .day-title { color: #4a2d61; }
+.weekly-row .status { color: #75508c; }
+.weekly-next { display: flex; flex-direction: column; gap: 4px; margin-top: 22px; padding: 17px 19px; border: 1px solid #d9c6e5; border-radius: 14px; background: #f8f2fc; color: #4a2d61; }
+.weekly-next span { font-size: 11px; font-weight: 700; }
+.weekly-next strong { font-size: 16px; line-height: 1.5; }
+.weekly-next span:last-child { align-self: flex-end; text-decoration: underline; }
+.weekly-intro { margin: 0 0 15px; padding: 12px 15px; border-radius: 10px; background: #f3edf8; color: #674d79; font-size: 12px; line-height: 1.7; }
+.weekly-meditation p { margin: 0 0 17px; font-size: 14px; line-height: 1.95; word-break: keep-all; }
+.weekly-meditation p:last-child { margin-bottom: 0; }
+.weekly-label { display: block; font-size: 14px; font-weight: 700; line-height: 1.6; margin-bottom: 5px; }
+.weekly-label + .help { margin: 0 0 9px; }
+.site-footer span { color: #8b65a4; }
+.login-hero { padding-top: 48px; padding-bottom: 44px; }
+.login-hero:after { display: none; }
+.login-hero h1 { font-size: clamp(23px, 6.7vw, 30px); letter-spacing: -.06em; word-break: keep-all; }
+.login-card { margin-top: 8px; }
+.login-card h2 { margin-bottom: 20px; }
+.login-label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 9px; }
+.login-label + .login-input { margin-bottom: 14px; }
+.login-input { font-size: 18px; font-weight: 700; text-align: center; height: 54px; }
+.login-pin { -webkit-text-security: disc; }
+.login-input::placeholder { color: #bbabc7; }
+.login-submit { width: 100%; margin-top: 20px; min-height: 52px; }
+.login-submit:disabled,
+#complete:disabled { opacity: .65; cursor: wait; }
+.switch-code { border: 0; background: transparent; color: #694582; font-size: 11px; font-weight: 700; text-decoration: underline; padding: 8px 0 0; }
+.detail-switch { color: var(--season-muted); padding: 0; margin-left: 14px; }
+.profile-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; flex-wrap: wrap; }
+.profile-actions .switch-code { padding: 0; }
+.delete-profile { border: 0; background: transparent; color: #9c4a58; font-size: 11px; font-weight: 700; text-decoration: underline; padding: 0; }
+
+.profiles-panel {
+  width: calc(100% - 24px);
+  max-width: 680px;
+  margin: 16px auto 24px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e9e0ed;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px #173f4210;
+}
+.profiles-panel h2 { font-size: 13px; color: #75508c; margin: 0 0 12px; font-weight: 800; }
+.profiles-empty { font-size: 12px; color: #786787; margin: 0; line-height: 1.6; }
+.profiles-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.profile-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 11px;
+  background: #f8f3fb;
+  border: 1px solid #e6daee;
+  font-size: 12px;
+}
+.profile-item.is-me { border-color: #8b5fb1; background: #f1e6f9; }
+.profile-item.is-clickable { cursor: pointer; }
+.profile-item.is-clickable:hover { border-color: #aa86c1; }
+.profile-name { font-weight: 700; color: #352344; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-days { flex: none; font-size: 11px; font-weight: 700; color: #694582; }
+
+@media (min-width: 1120px) {
+  .profiles-panel {
+    position: fixed;
+    top: 30px;
+    left: max(20px, calc(50% - 340px - 246px));
+    width: 226px;
+    margin: 0;
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  .site-header { padding: 0 17px; }
+  .site-header .brand { font-size: 12px; }
+  .site-header .eyebrow { font-size: 9px; letter-spacing: .1em; }
+  .header-logo img { width: 130px; }
+}
+@media (max-width: 350px) {
+  .site-header { padding: 0 13px; gap: 6px; }
+  .site-header .brand { font-size: 11px; }
+  .header-logo img { width: 108px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .hero,
+  .detail-top { transition: none; }
+}

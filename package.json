@@ -1,0 +1,13 @@
+{
+  "name": "incheon-young-adult-advent-2026",
+  "version": "1.0.0",
+  "description": "2026 인천교회 청년회 대림절 27일 묵상",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "incheon-young-adult-advent-2026",
   "main": "worker.js",
+  "workers_dev": true,
   "compatibility_date": "2026-01-01",
   "assets": {
     "directory": "./public",
